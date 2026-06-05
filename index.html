@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" class="lenis">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Montfort Group</title>
+  <meta name="description" content="Montfort is a global commodity trading and asset investment company." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,200;0,300;0,400;0,600;1,100;1,200;1,300&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor">
+    <div class="cursor-inner">
+      <div class="cursor-circle"></div>
+      <div class="cursor-dot"></div>
+      <div class="cursor-dots cursor-dots-left"></div>
+      <div class="cursor-dots cursor-dots-right"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="header" data-theme="dark">
+    <div class="header-inner container">
+      <nav class="header-nav">
+        <ul class="nav-links">
+          <li><a href="#" class="nav-link active"><span>Montfort Group</span></a></li>
+          <li><a href="#trading" class="nav-link"><span>Montfort Trading</span></a></li>
+          <li><a href="#capital" class="nav-link"><span>Montfort Capital</span></a></li>
+          <li><a href="#maritime" class="nav-link"><span>Montfort Maritime</span></a></li>
+          <li><a href="#energy" class="nav-link"><span>Fort Energy</span></a></li>
+        </ul>
+        <div class="header-navbar"></div>
+      </nav>
+      <div class="header-menu-w">
+        <a href="#news" class="news-w">
+          <p>News</p>
+          <div class="news-counter"><span>19</span></div>
+        </a>
+        <button class="menu-cta" id="menuBtn">
+          <p><span>Menu</span><span>Menu</span></p>
+          <div class="menu-dots">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Overlay -->
+  <div class="montfort-menu" id="menu">
+    <div class="menu-grid">
+      <nav class="menu-nav">
+        <ul>
+          <li><a href="#" class="menu-nav-link active">
+            <div class="menu-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><path fill="currentColor" d="M1 4.4a.6.6 0 0 0 0 1.2zm8.424 1.024a.6.6 0 0 0 0-.848L5.606.757a.6.6 0 1 0-.849.849L8.151 5 4.757 8.394a.6.6 0 1 0 .849.849zM1 5.6h8V4.4H1z"/></svg></div>
+            <span>Montfort Group</span>
+          </a></li>
+          <li><a href="#trading" class="menu-nav-link">
+            <div class="menu-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><path fill="currentColor" d="M1 4.4a.6.6 0 0 0 0 1.2zm8.424 1.024a.6.6 0 0 0 0-.848L5.606.757a.6.6 0 1 0-.849.849L8.151 5 4.757 8.394a.6.6 0 1 0 .849.849zM1 5.6h8V4.4H1z"/></svg></div>
+            <span>Montfort Trading</span>
+          </a></li>
+          <li><a href="#capital" class="menu-nav-link">
+            <div class="menu-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><path fill="currentColor" d="M1 4.4a.6.6 0 0 0 0 1.2zm8.424 1.024a.6.6 0 0 0 0-.848L5.606.757a.6.6 0 1 0-.849.849L8.151 5 4.757 8.394a.6.6 0 1 0 .849.849zM1 5.6h8V4.4H1z"/></svg></div>
+            <span>Montfort Capital</span>
+          </a></li>
+          <li><a href="#maritime" class="menu-nav-link">
+            <div class="menu-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><path fill="currentColor" d="M1 4.4a.6.6 0 0 0 0 1.2zm8.424 1.024a.6.6 0 0 0 0-.848L5.606.757a.6.6 0 1 0-.849.849L8.151 5 4.757 8.394a.6.6 0 1 0 .849.849zM1 5.6h8V4.4H1z"/></svg></div>
+            <span>Montfort Maritime</span>
+          </a></li>
+          <li><a href="#energy" class="menu-nav-link">
+            <div class="menu-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><path fill="currentColor" d="M1 4.4a.6.6 0 0 0 0 1.2zm8.424 1.024a.6.6 0 0 0 0-.848L5.606.757a.6.6 0 1 0-.849.849L8.151 5 4.757 8.394a.6.6 0 1 0 .849.849zM1 5.6h8V4.4H1z"/></svg></div>
+            <span>Fort Energy</span>
+          </a></li>
+        </ul>
+      </nav>
+      <div class="menu-terms">
+        <ul>
+          <li class="terms-link"><a href="#contact"><span>Contact</span><span>Contact</span></a></li>
+          <li class="terms-link"><a href="#sustainability"><span>ESG</span><span>ESG</span></a></li>
+          <li class="terms-link"><a href="#privacy"><span>Privacy policy</span><span>Privacy policy</span></a></li>
+          <li class="terms-link"><a href="#terms"><span>Terms of use</span><span>Terms of use</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="menu-overlay-bg"></div>
+    <button class="menu-close" id="menuClose">
+      <span></span><span></span>
+    </button>
+  </div>
+
+  <!-- WebGL Canvas -->
+  <div id="canvas-wrapper" aria-hidden="true">
+    <canvas id="webgl-canvas"></canvas>
+  </div>
+
+  <!-- Chapters Navigation -->
+  <nav class="chapters-navigation" id="chaptersNav">
+    <div class="chapters-list">
+      <div class="chapter-wrapper" data-chapter-key="hero">
+        <div class="chapter-link">
+          <div class="dot"></div>
+          <div class="progress-bar blue-part"></div>
+          <div class="progress-bar white-part"></div>
+          <div class="text-container"><span>Hero</span></div>
+        </div>
+      </div>
+      <div class="chapter-wrapper" data-chapter-key="who-we-are">
+        <div class="chapter-link">
+          <div class="dot"></div>
+          <div class="progress-bar blue-part"></div>
+          <div class="progress-bar white-part"></div>
+          <div class="text-container"><span>Who We Are</span></div>
+        </div>
+      </div>
+      <div class="chapter-wrapper" data-chapter-key="what-we-do">
+        <div class="chapter-link">
+          <div class="dot"></div>
+          <div class="progress-bar blue-part"></div>
+          <div class="progress-bar white-part"></div>
+          <div class="text-container"><span>What We Do</span></div>
+        </div>
+      </div>
+      <div class="chapter-wrapper" data-chapter-key="global">
+        <div class="chapter-link">
+          <div class="dot"></div>
+          <div class="progress-bar blue-part"></div>
+          <div class="progress-bar white-part"></div>
+          <div class="text-container"><span>Global Connectivity</span></div>
+        </div>
+      </div>
+      <div class="chapter-wrapper" data-chapter-key="sustainability">
+        <div class="chapter-link">
+          <div class="dot"></div>
+          <div class="progress-bar blue-part"></div>
+          <div class="progress-bar white-part"></div>
+          <div class="text-container"><span>Sustainability</span></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero section" id="hero" data-chapter="hero" data-theme-chapters="dark">
+      <div class="hero-inner container">
+        <div class="hero-divisions">
+          <span class="division-item active" data-division="trading">Trading</span>
+          <span class="division-item" data-division="capital">Capital</span>
+          <span class="division-item" data-division="maritime">Maritime</span>
+          <span class="division-item" data-division="energy">Fort Energy</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-title-word">Montfort</span>
+        </h1>
+        <div class="hero-scroll-cta">
+          <svg width="16" height="24" viewBox="0 0 16 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 1L7 23M7 23L1 17M7 23L13 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="fs-cta-s">Scroll down to discover</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO WE ARE -->
+    <section class="section who-we-are-section" id="WhoWeAre" data-chapter="who-we-are" data-theme-chapters="dark">
+      <div class="container section-inner">
+        <div class="section-label">
+          <span class="label-number">01</span>
+          <span class="label-line"></span>
+          <span class="label-text">Who we are</span>
+        </div>
+        <h2 class="spaced-title js-spaced-title">
+          Montfort is a global commodity trading and asset investment company.
+        </h2>
+        <div class="section-body">
+          <p class="section-desc">We trade, refine, store, and transport energy and commodities. We also invest in related assets and provide innovative services with integrity and efficiency to create long-term value for our clients.</p>
+          <a href="#" class="cta-link">
+            <span class="fs-cta-s">Who we are</span>
+            <svg width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 5h14M10 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT WE DO / SOLUTIONS -->
+    <section class="section solutions-section" id="WhatWeDo" data-chapter="what-we-do" data-theme-chapters="light">
+      <div class="container section-inner">
+        <div class="section-label">
+          <span class="label-number">02</span>
+          <span class="label-line"></span>
+          <span class="label-text">What we do</span>
+        </div>
+        <h2 class="spaced-title js-spaced-title">
+          We provide energy solutions with integrity and efficiency through our different business divisions.
+        </h2>
+        <p class="section-subdesc">Montfort's interlinked divisions complement each other, providing integrated services that leverage their combined expertise. This synergy enhances our operational efficiency, enabling us to drive collective success in the global market and deliver exceptional value to our stakeholders.</p>
+
+        <div class="solutions-layout" id="solutions-content">
+          <nav class="solutions-nav">
+            <button class="navigation-item active" data-index="0">
+              <span class="nav-number">1</span>
+              <span class="nav-name">Montfort Trading</span>
+            </button>
+            <button class="navigation-item" data-index="1">
+              <span class="nav-number">2</span>
+              <span class="nav-name">Montfort Capital</span>
+            </button>
+            <button class="navigation-item" data-index="2">
+              <span class="nav-number">3</span>
+              <span class="nav-name">Montfort Maritime</span>
+            </button>
+            <button class="navigation-item" data-index="3">
+              <span class="nav-number">4</span>
+              <span class="nav-name">Fort Energy</span>
+            </button>
+          </nav>
+          <div class="solutions-contents">
+            <div class="content-item active" data-index="0">
+              <div class="content-logos">
+                <div class="item-container logo-trading">MT</div>
+              </div>
+              <h3 class="content-title">Operating Efficiently by Leading with Innovation.</h3>
+              <p><div>Montfort Trading is a leading commodity trader focused on crude oil, petroleum products, metals, and agricultural commodities. With offices in Geneva, Dubai, and Singapore, we leverage our global network to provide bespoke solutions.</div></p>
+              <a href="#trading" class="cta-link content-cta">
+                <span class="fs-cta-s">Montfort Trading</span>
+                <svg width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 5h14M10 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <div class="content-item" data-index="1">
+              <div class="content-logos">
+                <div class="item-container logo-capital">MC</div>
+              </div>
+              <h3 class="content-title">Identify and seize opportunities that maximise Value.</h3>
+              <p><div>Montfort Capital invests in energy and commodity-related assets. Our approach combines deep sector expertise with disciplined investment analysis to identify and capture value opportunities.</div></p>
+              <a href="#capital" class="cta-link content-cta">
+                <span class="fs-cta-s">Montfort Capital</span>
+                <svg width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 5h14M10 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <div class="content-item" data-index="2">
+              <div class="content-logos">
+                <div class="item-container logo-maritime">MM</div>
+              </div>
+              <h3 class="content-title">Powering Global Trade with Maritime Excellence.</h3>
+              <p><div>Montfort Maritime provides integrated maritime solutions including vessel operations, cargo management, and fleet management services. Our expertise spans tankers, bulk carriers, and specialized vessels.</div></p>
+              <a href="#maritime" class="cta-link content-cta">
+                <span class="fs-cta-s">Montfort Maritime</span>
+                <svg width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 5h14M10 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <div class="content-item" data-index="3">
+              <div class="content-logos">
+                <div class="item-container logo-energy">FE</div>
+              </div>
+              <h3 class="content-title">Delivering Clean Energy Solutions for a Sustainable Future.</h3>
+              <p><div>Fort Energy develops and operates renewable energy projects globally. From solar and wind to hydro and biomass, we are committed to accelerating the energy transition with innovative, scalable solutions.</div></p>
+              <a href="#energy" class="cta-link content-cta">
+                <span class="fs-cta-s">Fort Energy</span>
+                <svg width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 5h14M10 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GLOBAL CONNECTIVITY -->
+    <section class="section global-section" id="GlobalConnectivity" data-chapter="global" data-theme-chapters="dark">
+      <div class="container section-inner">
+        <div class="section-label">
+          <span class="label-number">03</span>
+          <span class="label-line"></span>
+          <span class="label-text">Global connectivity</span>
+        </div>
+        <h2 class="spaced-title js-spaced-title">
+          We operate across the world's most strategic commodity hubs.
+        </h2>
+        <div class="offices-grid">
+          <div class="office-item">
+            <div class="office-city">Geneva</div>
+            <div class="office-detail">
+              <p>+41 22 741 5900</p>
+              <p>gva.reception@mont-fort.com</p>
+            </div>
+          </div>
+          <div class="office-item">
+            <div class="office-city">Dubai</div>
+            <div class="office-detail">
+              <p>+971 4 591 4032</p>
+              <p>uae.reception@mont-fort.com</p>
+            </div>
+          </div>
+          <div class="office-item">
+            <div class="office-city">Singapore</div>
+            <div class="office-detail">
+              <p>+65 3105 1583</p>
+              <p>sing.reception@mont-fort.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="globe-container" id="globe-container">
+          <!-- Globe dots rendered by Three.js or CSS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SUSTAINABILITY -->
+    <section class="section sustainability-section" id="Sustainability" data-chapter="sustainability" data-theme-chapters="light">
+      <div class="container section-inner">
+        <div class="section-label">
+          <span class="label-number">04</span>
+          <span class="label-line"></span>
+          <span class="label-text">Sustainability</span>
+        </div>
+        <h2 class="spaced-title js-spaced-title">
+          We are committed to responsible and sustainable business practices.
+        </h2>
+        <div class="esg-grid">
+          <div class="esg-item reveal-item">
+            <div class="esg-icon">E</div>
+            <h3>Environmental</h3>
+            <p>We minimize our environmental footprint across all operations, continuously improving our processes and investing in cleaner energy solutions.</p>
+          </div>
+          <div class="esg-item reveal-item">
+            <div class="esg-icon">S</div>
+            <h3>Social</h3>
+            <p>We are committed to the well-being of our employees, the communities in which we operate, and the broader society we serve.</p>
+          </div>
+          <div class="esg-item reveal-item">
+            <div class="esg-icon">G</div>
+            <h3>Governance</h3>
+            <p>We uphold the highest standards of corporate governance, ethics, and transparency in all our business activities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="section news-section" id="news" data-theme-chapters="dark">
+      <div class="container section-inner">
+        <div class="section-label">
+          <span class="label-number">05</span>
+          <span class="label-line"></span>
+          <span class="label-text">Latest news</span>
+        </div>
+        <div class="news-header">
+          <h2 class="section-title-sm">News &amp; Updates</h2>
+          <a href="#" class="cta-link">
+            <span class="fs-cta-s">All news</span>
+            <svg width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 5h14M10 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="news-grid">
+          <article class="news-card reveal-item">
+            <div class="news-card-inner">
+              <div class="news-date">March 2025</div>
+              <h3 class="news-title">Montfort Group expands its renewable energy portfolio with new solar projects.</h3>
+              <a href="#" class="news-link">Read more →</a>
+            </div>
+          </article>
+          <article class="news-card reveal-item">
+            <div class="news-card-inner">
+              <div class="news-date">February 2025</div>
+              <h3 class="news-title">Montfort Trading strengthens presence in Asian energy markets.</h3>
+              <a href="#" class="news-link">Read more →</a>
+            </div>
+          </article>
+          <article class="news-card reveal-item">
+            <div class="news-card-inner">
+              <div class="news-date">January 2025</div>
+              <h3 class="news-title">Fort Energy announces completion of 200MW wind farm in Northern Europe.</h3>
+              <a href="#" class="news-link">Read more →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">Montfort</span>
+          <p class="footer-tagline">Global commodity trading and asset investment.</p>
+        </div>
+        <div class="footer-offices">
+          <div class="footer-office">
+            <div class="office-label">Geneva</div>
+            <a href="tel:+41227415900">+41 22 741 5900</a>
+            <a href="mailto:gva.reception@mont-fort.com">gva.reception@mont-fort.com</a>
+          </div>
+          <div class="footer-office">
+            <div class="office-label">Dubai</div>
+            <a href="tel:+97145914032">+971 4 591 4032</a>
+            <a href="mailto:uae.reception@mont-fort.com">uae.reception@mont-fort.com</a>
+          </div>
+          <div class="footer-office">
+            <div class="office-label">Singapore</div>
+            <a href="tel:+6531051583">+65 3105 1583</a>
+            <a href="mailto:sing.reception@mont-fort.com">sing.reception@mont-fort.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Montfort Group. All rights reserved.</span>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
